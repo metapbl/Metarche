@@ -51,7 +51,7 @@ The README languages are set by the project (PRD §5), independent of the langua
 ## §4 Body
 Specific but short. The README is the front door: the path a first-time user follows is exact, and everything deeper lives in `docs/` and is linked. Too long beats too short, but when it grows, move content out instead of cutting it.
 
-- Sections, in this order (leave out what does not apply): what it does and why it is useful (PRD §1) · requirements · install · quick start · usage · project-specific sections · project status · help and contributing · security · credits · license.
+- Sections, in this order (leave out what does not apply): what it does and why it is useful (PRD §1) · screenshots (§7) · requirements · install · quick start · usage · project-specific sections · project status · help and contributing · security · credits · license.
 - Install: the basic case in a few lines, as copy-paste commands; other platforms and special cases in a short sub-section.
 - Quick start: the smallest real example from a fresh install, with the expected output or what the user sees. Use real commands from AGENTS.md that actually run.
 - After each code block, say in one sentence what happens when it runs.
@@ -80,3 +80,14 @@ Specific but short. The README is the front door: the path a first-time user fol
 - Open the badge images. For badges with `logo=`, confirm the logo actually shows (an icon dropped from the set disappears silently).
 - In-page links (`#heading`) use each translation's own headings.
 - Search for the §4 forbidden information and show there is none.
+- If §7 applies: every image exists, is at most 2 MB and has alt text; it was regenerated after the last change to the screens it shows; opening each one shows none of the §4 forbidden information; third-party assets have an attribution line.
+
+## §7 Screenshots
+Only when PRD §5 says the project has a screen users see (GUI, web page, TUI, or terminal output that shows the tool better than words).
+- Place: a `## Screenshots` section right after "what it does". Every translation uses the same images.
+- Generate them, do not capture by hand: a script or test option in the repository renders the screens with sample data and writes the image files. Rerun it whenever the screens it shows change, and list the command in AGENTS.md.
+- Sample data only: no real names, IP addresses, host or device names, file paths, accounts or personal data on screen (§4). A hand capture needs this check on every frame, which is why generation is the default.
+- Third-party assets in the images (pictures, media, icons): public domain or a license that allows it, with a one-line attribution under the images.
+- Format: PNG for a still screen; a short looping animation (e.g. GIF) for a flow, showing the main path in a few scenes. Store under `docs/images/`, at most 2 MB per file. Give every image alt text that says what happens in it.
+- When an image's content changes, change its file name (e.g. a `-v2` suffix) and the links. GitHub serves README images through a cache that keeps showing the old image under the same name.
+- If the app has light and dark themes, show both side by side in a table, light on the left and dark on the right.

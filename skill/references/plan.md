@@ -35,7 +35,7 @@ Test seam: {the public interface the acceptance tests use; one, as high as possi
 - Tests come in two layers: outside, acceptance tests taken from the PRD acceptance criteria (Given–When–Then); inside, function-level tests. A feature is done only when its outer tests pass.
 - If there is no test tool yet, task 1 sets one up.
 - Before the first task that changes existing code (adopt), add a characterization-test task: a test that pins the current behavior of the `file > function` to be changed. Pin it even if the current behavior is a bug, and change that test when you fix it.
-- If PRD §5 says the repository is public, put a "README update" task right before acceptance (readme.md; its checks are in §6 there).
+- If PRD §5 says the repository is public, put a "README update" task right before acceptance (readme.md; its checks are in §6 there). If PRD §5 asks for screenshots, put a "screenshot generator" task before it (readme.md §7); the README task reruns it.
 - If a PRD feature has security acceptance criteria, carry them into the acceptance tests (an unauthorized user and tampered input are rejected).
 - Good tests check behavior through public functions and commands. Expected values are not computed from the code; use values independent of it, such as those in the PRD acceptance criteria. Use mocks only at system boundaries such as external APIs, time and randomness.
 - Do not mix a structural change (rename, extract, move) and a behavior change in one task. If both are needed, put the structural task first; the tests must pass unchanged before and after it.

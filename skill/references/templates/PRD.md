@@ -40,6 +40,7 @@ Status: draft | Stage: 1 Purpose | Updated: YYYY-MM-DD
 - Performance (startup time, responsiveness, resources):
 - Distribution form:
 - Public repository or not; README audience and languages (if public, the `readme.md` standard):
+- README screenshots or not; the screens shown and light/dark themes (`readme.md` §7):
 - Logs (location, format, verbose mode):
 - Security level and why (details in `docs/SECURITY_POLICY.md`):
 

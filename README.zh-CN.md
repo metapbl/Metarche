@@ -113,6 +113,7 @@ skill/
    ├─ security.md      安全策略（级别、数据分级、信任边界、加密）
    ├─ upgrade.md       把技能修订应用到现有项目（修订台账）
    ├─ readme.md        公开仓库的 README 规范（语言行、Shields.io 徽章）
+   ├─ help.md          应用内帮助规范（主题、文案、翻译顺序）
    └─ templates/       PRD、SECURITY_POLICY、QA_LOG、OPEN、DECISIONS、AGENTS、CLAUDE、PROGRESS、REFERENCE、profile、hooks/、claude/、codex/
 ~~~
 

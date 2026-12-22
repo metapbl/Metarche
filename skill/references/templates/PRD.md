@@ -41,6 +41,7 @@ Status: draft | Stage: 1 Purpose | Updated: YYYY-MM-DD
 - Distribution form:
 - Public repository or not; README audience and languages (if public, the `readme.md` standard):
 - README screenshots or not; the screens shown and light/dark themes (`readme.md` §7):
+- In-app help or not; how it opens, topics, languages, where AI translation is disclosed (`help.md` §1):
 - Logs (location, format, verbose mode):
 - Security level and why (details in `docs/SECURITY_POLICY.md`):
 

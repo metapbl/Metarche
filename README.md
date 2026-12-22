@@ -111,6 +111,7 @@ skill/
    ├─ security.md      security policy (level, data classes, trust boundaries, encryption)
    ├─ upgrade.md       applying skill revisions to existing projects (revision ledger)
    ├─ readme.md        README standard for public repositories (language line, Shields.io badges)
+   ├─ help.md          in-app help standard (topics, wording, order of translation)
    └─ templates/       PRD, SECURITY_POLICY, QA_LOG, OPEN, DECISIONS, AGENTS, CLAUDE, PROGRESS, REFERENCE, profile, hooks/, claude/, codex/
 ~~~
 

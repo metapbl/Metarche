@@ -57,7 +57,7 @@ Projects created before the agent-neutral layout keep the marker on the first li
 | 4 Approach | discover | discover.md §4, security.md §1–6 | PRD §4–5, SECURITY_POLICY | option choice |
 | 5 Settle | discover | discover.md §5 | PRD and SECURITY_POLICY `approved` | **PRD and security policy approval** |
 | 6 Docs | docs | docs.md, agents.md, security.md §8 | AGENTS.md (+ CLAUDE.md bridge), PROGRESS, REFERENCE, hooks, agent adapters | docs approval |
-| 7 Plan | plan | plan.md (readme.md if the repository is public) | `docs/plans/YYYY-MM-DD-*.md` | plan approval |
+| 7 Plan | plan | plan.md (readme.md if the repository is public, help.md if PRD §5 asks for in-app help) | `docs/plans/YYYY-MM-DD-*.md` | plan approval |
 | 8 Build | build | execute.md | code, records | per task |
 | 9 Improve | build | execute.md §improve | rule and skill proposals | proposal approval |
 | - | wrap | execute.md §wrap | PROGRESS update | - |

@@ -113,6 +113,7 @@ skill/
    ├─ security.md      セキュリティポリシー（レベル、データ分類、信頼境界、暗号化）
    ├─ upgrade.md       スキルの改訂を既存プロジェクトに反映（改訂台帳）
    ├─ readme.md        公開リポジトリの README 規格（言語行、Shields.io バッジ）
+   ├─ help.md          アプリ内ヘルプの規格（トピック、文言、翻訳の順序）
    └─ templates/       PRD・SECURITY_POLICY・QA_LOG・OPEN・DECISIONS・AGENTS・CLAUDE・PROGRESS・REFERENCE・profile、hooks/、claude/、codex/
 ~~~
 

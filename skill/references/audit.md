@@ -21,6 +21,7 @@ Check whether the documents match the actual code and state, and whether the cos
 | 14 | dependencies | the vulnerability check in policy §8 reports nothing high or above |
 | 15 | wired checks | check.ps1 `$checks` and finish.ps1 `$finish` are not empty. Empty is a warning (passes if PRD §6 says there are no checks) |
 | 16 | README | for a public repository, the readme.md §6 checks pass (translations match, commands run, links resolve, nothing forbidden) |
+| 17 | in-app help | if the app has help, the help.md §5 checks pass (names match the screen, nothing untranslated, text matches current behavior) |
 
 Projects created before the English version of this skill use `상태:` instead of `Status:`; treat it the same and suggest upgrade U7.
 

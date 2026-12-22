@@ -71,6 +71,7 @@ Pick only what is needed. Do not ask what the profile or the exploration already
 - Which coding agents will work on this project (Claude Code, Codex, others)? — recommended: the one running now. Each gets its adapter in the docs stage (agents.md).
 - Is the repository public? If so, who the README is for (developers or general users) and which languages — recommended: the six in readme.md §1 (English default). This becomes the README task in the plan.
 - If public: does it have a screen users see (GUI, web, TUI, telling terminal output)? If so, README screenshots generated from sample data (readme.md §7), and whether it has light and dark themes.
+- Does the app have a screen, and does it need in-app help? If so, settle what help.md §1 lists. This becomes the help task in the plan.
 
 ## §3 Read-back form
 

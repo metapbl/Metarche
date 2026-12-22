@@ -113,6 +113,7 @@ skill/
    ├─ security.md      보안 정책 (수준·데이터 등급·신뢰 경계·암호화)
    ├─ upgrade.md       스킬 개정분을 기존 프로젝트에 반영 (개정 대장)
    ├─ readme.md        공개 저장소의 README 규격 (언어 줄, Shields.io 배지)
+   ├─ help.md          앱 안 도움말 규격 (주제, 문구, 번역 순서)
    └─ templates/       PRD·SECURITY_POLICY·QA_LOG·OPEN·DECISIONS·AGENTS·CLAUDE·PROGRESS·REFERENCE·profile, hooks/, claude/, codex/
 ~~~
 

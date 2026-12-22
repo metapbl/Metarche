@@ -113,6 +113,7 @@ skill/
    ├─ security.md      политика безопасности (уровень, классы данных, границы доверия, шифрование)
    ├─ upgrade.md       применение изменений навыка к существующим проектам (журнал изменений)
    ├─ readme.md        стандарт README для публичных репозиториев (строка языков, значки Shields.io)
+   ├─ help.md          стандарт встроенной справки (темы, тексты, порядок перевода)
    └─ templates/       PRD, SECURITY_POLICY, QA_LOG, OPEN, DECISIONS, AGENTS, CLAUDE, PROGRESS, REFERENCE, profile, hooks/, claude/, codex/
 ~~~
 

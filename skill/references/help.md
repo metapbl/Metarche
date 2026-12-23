@@ -37,6 +37,7 @@ Revised 2026-12-23 after two desktop apps applied it. Adjust it when a project s
 - A test shows that, in every language, the names in the help match the screen and no text is left untranslated. It compares with the names in the screen code, not with strings the help or the test itself lists; otherwise it still passes after a name on the screen changes.
 - If options change what the help shows, check it with all of them on as well.
 - Claims and numbers were checked against the code (§4 step 2).
+- Each shortcut in the help was pressed on a real machine for every supported OS. The OS can take a key before the app receives it, and automated tests do not show this. If no machine is available, record that shortcut as unchecked on that OS instead of stating that it works.
 - The user approved the text in the real window.
 - The help opens offline, and its links point to sections that exist in each language's README.
 - A task that changes a feature, a name on the screen or a shortcut updates the help, its translations and the README together. Check this again before a release.

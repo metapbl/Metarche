@@ -58,7 +58,17 @@ macOS / Linux:
 ~~~
 mkdir -p ~/.agents/skills && ln -s ~/metarche/skill ~/.agents/skills/metarche
 ~~~
-Готово, когда `metarche` появится в `/skills` в Claude Code или Codex. Для обновления выполните `git pull` в папке репозитория.
+Готово, когда `metarche` появится в `/skills` в Claude Code или Codex.
+
+Обновление, Windows:
+~~~
+git -C "$env:USERPROFILE\My Projects\metarche" pull
+~~~
+macOS / Linux:
+~~~
+git -C ~/metarche pull
+~~~
+Команда загружает последнюю версию; связанная папка навыка обновляется сразу.
 
 ## Быстрый старт
 В пустой папке запустите агента и вызовите навык (`$metarche new` в Codex). Первая сессия выглядит так; metarche общается на вашем языке.
@@ -125,7 +135,10 @@ skill/
 
 ## Помощь и участие
 - Вопросы и сообщения об ошибках: [GitHub Issues](https://github.com/metapbl/Metarche/issues).
-- Pull request: сначала откройте issue и согласуйте изменение. Текст навыка — на английском и без названий личных инструментов; тесты хуков должны проходить: `pwsh -NoProfile -File tests/hooks.test.ps1`.
+- Pull request: сначала откройте issue и согласуйте изменение. Текст навыка — на английском и без названий личных инструментов; тесты хуков должны проходить. Запускайте их в папке репозитория:
+  ~~~
+  pwsh -NoProfile -File tests/hooks.test.ps1
+  ~~~
 
 ## Безопасность
 Сообщайте об уязвимостях приватно через [приватные отчёты об уязвимостях GitHub](https://github.com/metapbl/Metarche/security/advisories/new), а не в публичном issue.

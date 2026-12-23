@@ -58,7 +58,17 @@ macOS / Linux:
 ~~~
 mkdir -p ~/.agents/skills && ln -s ~/metarche/skill ~/.agents/skills/metarche
 ~~~
-在 Claude Code 或 Codex 的 `/skills` 中看到 `metarche` 即安装完成。更新时在仓库文件夹中运行 `git pull`。
+在 Claude Code 或 Codex 的 `/skills` 中看到 `metarche` 即安装完成。
+
+更新，Windows：
+~~~
+git -C "$env:USERPROFILE\My Projects\metarche" pull
+~~~
+macOS / Linux:
+~~~
+git -C ~/metarche pull
+~~~
+这会下载最新版本，已链接的技能文件夹会立即随之更新。
 
 ## 快速开始
 在空文件夹中启动智能体并调用本技能（Codex 中为 `$metarche new`）。第一次会话如下所示；metarche 会用你的语言交流。
@@ -125,7 +135,10 @@ skill/
 
 ## 帮助与贡献
 - 提问和报告缺陷：[GitHub Issues](https://github.com/metapbl/Metarche/issues)。
-- Pull request：请先开 issue 讨论改动。技能文本保持英文且不含个人工具名称，并确保钩子测试通过：`pwsh -NoProfile -File tests/hooks.test.ps1`。
+- Pull request：请先开 issue 讨论改动。技能文本保持英文且不含个人工具名称，并确保钩子测试通过。在仓库文件夹中运行测试：
+  ~~~
+  pwsh -NoProfile -File tests/hooks.test.ps1
+  ~~~
 
 ## 安全
 请通过 [GitHub 私密漏洞报告](https://github.com/metapbl/Metarche/security/advisories/new) 报告漏洞，不要发在公开 issue 中。

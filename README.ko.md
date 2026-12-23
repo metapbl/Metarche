@@ -58,7 +58,17 @@ macOS / Linux:
 ~~~
 mkdir -p ~/.agents/skills && ln -s ~/metarche/skill ~/.agents/skills/metarche
 ~~~
-Claude Code나 Codex의 `/skills`에 `metarche`가 보이면 끝입니다. 갱신은 저장소 폴더에서 `git pull`을 실행합니다.
+Claude Code나 Codex의 `/skills`에 `metarche`가 보이면 끝입니다.
+
+갱신, Windows:
+~~~
+git -C "$env:USERPROFILE\My Projects\metarche" pull
+~~~
+macOS / Linux:
+~~~
+git -C ~/metarche pull
+~~~
+최신 버전을 내려받으며, 연결된 스킬 폴더에 바로 반영됩니다.
 
 ## 빠른 시작
 빈 폴더에서 에이전트를 실행하고 스킬을 부릅니다(Codex에서는 `$metarche new`). 첫 세션은 아래처럼 진행되고, metarche는 사용자의 언어로 말합니다.
@@ -125,7 +135,10 @@ skill/
 
 ## 도움과 기여
 - 질문과 버그 제보: [GitHub Issues](https://github.com/metapbl/Metarche/issues).
-- Pull request: 먼저 이슈를 열어 변경을 협의해 주세요. 스킬 문장은 영어로, 개인 도구 이름 없이 쓰고, 훅 시험이 통과해야 합니다: `pwsh -NoProfile -File tests/hooks.test.ps1`.
+- Pull request: 먼저 이슈를 열어 변경을 협의해 주세요. 스킬 문장은 영어로, 개인 도구 이름 없이 쓰고, 훅 시험이 통과해야 합니다. 시험은 저장소 폴더에서 실행합니다:
+  ~~~
+  pwsh -NoProfile -File tests/hooks.test.ps1
+  ~~~
 
 ## 보안
 취약점은 공개 이슈가 아니라 [GitHub 비공개 취약점 제보](https://github.com/metapbl/Metarche/security/advisories/new)로 알려 주세요.

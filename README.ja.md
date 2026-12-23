@@ -58,7 +58,17 @@ macOS / Linux:
 ~~~
 mkdir -p ~/.agents/skills && ln -s ~/metarche/skill ~/.agents/skills/metarche
 ~~~
-Claude Code または Codex の `/skills` に `metarche` が表示されれば完了です。更新はリポジトリのフォルダーで `git pull` を実行します。
+Claude Code または Codex の `/skills` に `metarche` が表示されれば完了です。
+
+更新、Windows：
+~~~
+git -C "$env:USERPROFILE\My Projects\metarche" pull
+~~~
+macOS / Linux:
+~~~
+git -C ~/metarche pull
+~~~
+最新版がダウンロードされ、リンクしたスキルフォルダーにすぐ反映されます。
 
 ## クイックスタート
 空のフォルダーでエージェントを起動し、スキルを呼び出します（Codex では `$metarche new`）。最初のセッションは次のように進み、metarche はあなたの言語で話します。
@@ -125,7 +135,10 @@ skill/
 
 ## サポートと貢献
 - 質問とバグ報告：[GitHub Issues](https://github.com/metapbl/Metarche/issues)。
-- Pull request：まず issue を開いて変更内容を相談してください。スキルの文章は英語で、個人のツール名を含めず、フックのテストを通してください：`pwsh -NoProfile -File tests/hooks.test.ps1`。
+- Pull request：まず issue を開いて変更内容を相談してください。スキルの文章は英語で、個人のツール名を含めず、フックのテストを通してください。テストはリポジトリのフォルダーで実行します：
+  ~~~
+  pwsh -NoProfile -File tests/hooks.test.ps1
+  ~~~
 
 ## セキュリティ
 脆弱性は公開の issue ではなく、[GitHub の非公開脆弱性報告](https://github.com/metapbl/Metarche/security/advisories/new)で報告してください。

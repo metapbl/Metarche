@@ -53,7 +53,7 @@ Pick only what is needed. Do not ask what the profile or the exploration already
 - Security: if permissions are involved or the feature handles data of class sensitive or above (security.md §4), settle who may do it and at least one security acceptance criterion (an unauthorized user, tampered input).
 
 ### 4 Approach
-- Runtime environment (OS, language version, network) and distribution form (exe, web, script).
+- Runtime environment (OS, language version, network) and distribution form per OS (exe, web, script, or an app users build on their own computer with one command, readme.md §8).
 - Language skill: if a language skill for the main language is installed (a skill installed next to this one, with a `references/metarche.md`), read that file and follow it. Otherwise use this question bank.
 - Ask about key technology choices with the §4 comparison form.
 - External dependencies (libraries, APIs, hardware) and alternatives.

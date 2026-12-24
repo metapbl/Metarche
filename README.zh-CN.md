@@ -23,7 +23,7 @@
 meta + archē：通过问答确定 PRD、文档和计划，再经过审批关卡完成实现的智能体技能。
 
 > [!NOTE]
-> 本技能的指令以英语编写。它会用你的语言与你交流，并用你的语言编写项目文档（PRD、CLAUDE.md、计划）。
+> 本技能的指令以英语编写。它会用你的语言与你交流，并用你的语言编写项目文档（PRD、AGENTS.md、计划）。
 
 ## 功能
 - 通过问答确定目的、范围、功能和实现方式，然后请你批准 PRD。
@@ -97,12 +97,12 @@ What problem should this project solve, and how do you handle it today?
 本技能不会被自动调用（`disable-model-invocation: true`），只有你主动调用时才运行。在 Codex 中用 `$metarche` 调用（例如 `$metarche new`）；`agents/openai.yaml` 防止 Codex 自行调用。
 
 ## 语言技能
-Metarche 本身与编程语言无关。语言技能为某一种语言补充所需的值。如果 `~/.claude/skills/` 下的某个技能包含 `references/metarche.md`，Metarche 会在问答（第 4 步）、文档和计划阶段读取它；没有时 Metarche 照常运行。
+Metarche 本身与编程语言无关。语言技能为某一种语言补充所需的值。如果与 Metarche 位于同一技能文件夹的某个技能包含 `references/metarche.md`，Metarche 会在问答（第 4 步）、文档和计划阶段读取它；没有时 Metarche 照常运行。
 
 `references/metarche.md` 应包含：
 1. 该语言需要的额外问题
 2. 检查命令：按文件（接收被编辑文件的路径）和回合结束时（整个项目）
-3. 要写入 CLAUDE.md 的内容
+3. 要写入 AGENTS.md 的内容
 4. 计划的第一个任务（项目骨架）及其验证方法
 
 示例：用于 Rust 的 [Rustarche](https://github.com/metapbl/Rustarche)。

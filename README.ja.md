@@ -23,7 +23,7 @@
 meta + archē：質疑応答で PRD・ドキュメント・計画を固め、承認ゲートを通して実装まで進めるエージェントスキル。
 
 > [!NOTE]
-> スキルの指示文は英語で書かれています。あなたとの会話とプロジェクトのドキュメント（PRD、CLAUDE.md、計画）には、あなたの言語を使います。
+> スキルの指示文は英語で書かれています。あなたとの会話とプロジェクトのドキュメント（PRD、AGENTS.md、計画）には、あなたの言語を使います。
 
 ## できること
 - 質疑応答で目的・範囲・機能・方式を決め、PRD の承認を求めます。
@@ -97,12 +97,12 @@ What problem should this project solve, and how do you handle it today?
 このスキルは自動では呼び出されません（`disable-model-invocation: true`）。呼び出したときだけ動作します。Codex では `$metarche` で呼び出します（例：`$metarche new`）。`agents/openai.yaml` が Codex による自動呼び出しを止めます。
 
 ## 言語スキル
-Metarche 自体は特定の言語に依存しません。言語スキルが、ある言語に必要な値を追加します。`~/.claude/skills/` 以下のスキルに `references/metarche.md` があれば、Metarche は質疑応答（ステップ 4）・ドキュメント・計画の段階でそれを読みます。なければ Metarche だけでそのまま進みます。
+Metarche 自体は特定の言語に依存しません。言語スキルが、ある言語に必要な値を追加します。Metarche と同じスキルフォルダーにあるスキルに `references/metarche.md` があれば、Metarche は質疑応答（ステップ 4）・ドキュメント・計画の段階でそれを読みます。なければ Metarche だけでそのまま進みます。
 
 `references/metarche.md` に含めるもの：
 1. その言語に必要な追加の質問
 2. チェックコマンド：ファイル単位（編集したファイルのパスを受け取る）とターン終了時（プロジェクト全体）
-3. CLAUDE.md に入れる行
+3. AGENTS.md に入れる行
 4. 計画の最初のタスク（プロジェクトの骨組み）とその確認方法
 
 例：Rust 用の [Rustarche](https://github.com/metapbl/Rustarche)。

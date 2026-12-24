@@ -23,7 +23,7 @@
 meta + archē(메타르케): 질의응답으로 PRD·문서·계획을 세우고, 승인 관문을 거쳐 구현까지 이어 가는 에이전트 스킬.
 
 > [!NOTE]
-> 스킬의 지시문은 영어로 쓰여 있습니다. 사용자와의 대화와 프로젝트 문서(PRD, CLAUDE.md, 계획)는 사용자의 언어로 작성합니다.
+> 스킬의 지시문은 영어로 쓰여 있습니다. 사용자와의 대화와 프로젝트 문서(PRD, AGENTS.md, 계획)는 사용자의 언어로 작성합니다.
 
 ## 하는 일
 - 질의응답으로 목적·범위·기능·방식을 정하고 PRD를 승인받습니다.
@@ -97,12 +97,12 @@ What problem should this project solve, and how do you handle it today?
 자동으로 호출되지 않습니다(`disable-model-invocation: true`). 직접 불렀을 때만 작동합니다. Codex에서는 `$metarche`로 부릅니다(예: `$metarche new`). `agents/openai.yaml`이 Codex가 스스로 불러오지 않게 막습니다.
 
 ## 언어 스킬
-Metarche 자체는 특정 언어에 묶이지 않습니다. 언어 스킬이 한 언어에 필요한 값을 더합니다. `~/.claude/skills/` 아래 스킬에 `references/metarche.md`가 있으면, Metarche는 질의응답(4단계)·문서·계획 단계에서 그 파일을 읽습니다. 없으면 Metarche만으로 그대로 진행합니다.
+Metarche 자체는 특정 언어에 묶이지 않습니다. 언어 스킬이 한 언어에 필요한 값을 더합니다. Metarche와 같은 스킬 폴더에 있는 스킬에 `references/metarche.md`가 있으면, Metarche는 질의응답(4단계)·문서·계획 단계에서 그 파일을 읽습니다. 없으면 Metarche만으로 그대로 진행합니다.
 
 `references/metarche.md`에 담을 것:
 1. 그 언어에 필요한 추가 질문
 2. 검사 명령: 파일 단위(고친 파일 경로를 받음)와 작업 끝(프로젝트 전체)
-3. CLAUDE.md에 넣을 줄
+3. AGENTS.md에 넣을 줄
 4. 계획 1번 작업(프로젝트 뼈대)과 확인 방법
 
 예: Rust용 [Rustarche](https://github.com/metapbl/Rustarche).

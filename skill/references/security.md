@@ -100,7 +100,7 @@ When a security problem is found during the build:
 ## §8 Carrying it into the agents (docs stage)
 | Policy | Goes to |
 |---|---|
-| Secret locations | Claude Code: `.claude/settings.json` `permissions.deny` (`Read`, `Edit`); every agent: the AGENTS.md secret-file rule |
+| Secret locations | Claude Code: `.claude/settings.json` `permissions.deny` (`Read` rules; they block Edit and Write on the same files too); every agent: the AGENTS.md secret-file rule |
 | Review criteria (this project's lines from §5) | Claude Code with the security-guidance plugin: `.claude/claude-security-guidance.md` (under 8 KB) |
 | Banned patterns a machine can catch | security linters in the check hook; with the plugin also `.claude/security-patterns.json` (semgrep, bandit, etc.) |
 | Dependency check command | AGENTS.md commands section, audit |

@@ -21,7 +21,7 @@
 meta + archē: an agent skill that turns a Q&A interview into a PRD, docs and a plan, then builds behind gates.
 
 > [!NOTE]
-> The skill's instructions are in English. It talks to you and writes project documents (PRD, CLAUDE.md, plans) in your language.
+> The skill's instructions are in English. It talks to you and writes project documents (PRD, AGENTS.md, plans) in your language.
 
 ## What it does
 - Settles purpose, scope, features and approach through a Q&A interview, then asks you to approve a PRD.
@@ -95,12 +95,12 @@ Answers go to `docs/discovery/QA_LOG.md` and decisions to `DECISIONS.md`. After 
 The skill is never invoked automatically (`disable-model-invocation: true`). It runs only when you call it. In Codex, call it as `$metarche` (e.g. `$metarche new`); `agents/openai.yaml` keeps Codex from picking it up on its own.
 
 ## Language skills
-Metarche itself is language-neutral. A language skill adds the values for one language. If a skill under `~/.claude/skills/` has `references/metarche.md`, Metarche reads it in the interview (step 4), docs and plan stages. Without one, Metarche works as is.
+Metarche itself is language-neutral. A language skill adds the values for one language. If a skill in the same skills folder as Metarche has `references/metarche.md`, Metarche reads it in the interview (step 4), docs and plan stages. Without one, Metarche works as is.
 
 `references/metarche.md` should hold:
 1. Extra interview questions for that language
 2. Check commands: per file (takes the edited file path) and end of turn (project-wide)
-3. Lines to put into CLAUDE.md
+3. Lines to put into AGENTS.md
 4. The first plan task (project skeleton) and how to verify it
 
 Example: [Rustarche](https://github.com/metapbl/Rustarche) for Rust.

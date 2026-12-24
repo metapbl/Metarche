@@ -34,7 +34,7 @@ The global instructions are `~/.claude/CLAUDE.md` for Claude Code and `~/.codex/
 | `.codex/rules/metarche.rules` | `templates/codex/rules/metarche.rules` — prompt before `git commit` and `git push` |
 - Project `.codex/` files load only when the project is trusted, and each hook must be reviewed and trusted in `/hooks` (again after it changes). Tell the user both steps.
 - Hook commands run in the session folder, so start Codex at the project root (the scripts find the root themselves, but the command path `.metarche/hooks/...` is relative).
-- Codex rules are experimental and govern commands outside the sandbox. Codex has no rule that denies reading a file the way Claude Code does; the AGENTS.md rule on secret files is the guard.
+- Codex rules are experimental and govern commands outside the sandbox. They match only the exact start of a command, so `git -C . push` is not caught; there the guard is committing and pushing only after approval (execute.md). Codex has no rule that denies reading a file the way Claude Code does; the AGENTS.md rule on secret files is the guard.
 - No `/security-review` or security-guidance plugin; ask for a security review in the conversation instead.
 - Check: `codex execpolicy check --rules .codex/rules/metarche.rules -- git push` prompts; `/hooks` lists the hooks as trusted; a planted check failure comes back after an edit.
 

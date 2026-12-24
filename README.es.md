@@ -23,7 +23,7 @@
 meta + archē: una skill de agente que convierte una entrevista de preguntas y respuestas en un PRD, documentos y un plan, y luego construye con puertas de aprobación.
 
 > [!NOTE]
-> Las instrucciones de la skill están en inglés. Habla contigo y escribe los documentos del proyecto (PRD, CLAUDE.md, planes) en tu idioma.
+> Las instrucciones de la skill están en inglés. Habla contigo y escribe los documentos del proyecto (PRD, AGENTS.md, planes) en tu idioma.
 
 ## Qué hace
 - Define el propósito, el alcance, las funciones y el enfoque mediante una entrevista y luego te pide aprobar un PRD.
@@ -97,12 +97,12 @@ Las respuestas van a `docs/discovery/QA_LOG.md` y las decisiones a `DECISIONS.md
 La skill nunca se invoca automáticamente (`disable-model-invocation: true`). Solo se ejecuta cuando la llamas. En Codex se llama como `$metarche` (p. ej. `$metarche new`); `agents/openai.yaml` evita que Codex la cargue por su cuenta.
 
 ## Skills de lenguaje
-Metarche no depende de ningún lenguaje de programación. Una skill de lenguaje añade los valores para un lenguaje concreto. Si una skill dentro de `~/.claude/skills/` tiene `references/metarche.md`, Metarche lo lee en la entrevista (paso 4) y en las etapas de documentos y plan. Sin ella, Metarche funciona igual.
+Metarche no depende de ningún lenguaje de programación. Una skill de lenguaje añade los valores para un lenguaje concreto. Si una skill de la misma carpeta de skills que Metarche tiene `references/metarche.md`, Metarche lo lee en la entrevista (paso 4) y en las etapas de documentos y plan. Sin ella, Metarche funciona igual.
 
 `references/metarche.md` debe contener:
 1. Preguntas adicionales para ese lenguaje
 2. Comandos de comprobación: por archivo (recibe la ruta del archivo editado) y al final del turno (todo el proyecto)
-3. Líneas para incluir en CLAUDE.md
+3. Líneas para incluir en AGENTS.md
 4. La primera tarea del plan (esqueleto del proyecto) y cómo verificarla
 
 Ejemplo: [Rustarche](https://github.com/metapbl/Rustarche) para Rust.
